@@ -23,3 +23,11 @@ ps aux --sort=-%cpu | head -6
 echo
 echo "=== Network Connectivity ==="
 ping -c 2 8.8.8.8 >/dev/null 2>&1 && echo "Internet: OK" || echo "Internet: FAILED"
+echo "=== Load Average ==="
+cat /proc/loadavg
+
+echo "=== Network Connections ==="
+ss -tuln | head -10
+
+echo "=== Service Status ==="
+systemctl status ssh --no-pager -l
