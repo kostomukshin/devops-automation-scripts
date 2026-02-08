@@ -1,2 +1,4 @@
-# Database Configuration/nDB_HOST=localhost
-# Application Configuration\nAPP_PORT=8080
+# Database Configuration
+DB_HOST=localhost
+# Application Configuration
+APP_PORT=8080
